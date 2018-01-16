@@ -2,7 +2,7 @@
 [[Home]]
 
 # User Guide
-[[Create-A-DataBase]]
+[[Create A DataBase]]
 
 [[Filters]]
 
