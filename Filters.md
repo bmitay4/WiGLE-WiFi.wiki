@@ -17,6 +17,7 @@ Enter a start and end date according to the format in the software, and check V 
 
 ## Geographic location filter
 Insert the borders of latitude, longitude, and height, and check V in the Location Filter box
+
 ![Time](https://i.imgur.com/adauZhv.png)
 
 ## ID Filter filter
