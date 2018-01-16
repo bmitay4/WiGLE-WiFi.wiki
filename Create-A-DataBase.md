@@ -22,3 +22,5 @@ Note that after selecting the files to create the database, the destination file
 
 **Once you've selected the sources for your database, we're ready to move.**
 **Click Generate DB to create your own database.**
+
+![Click Generate](blob:https://imgur.com/f1885eab-b0cb-42b1-8990-85f7101d1340)
