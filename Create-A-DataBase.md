@@ -19,3 +19,6 @@ At the user's disposal, there are three options for building a database:
 Note that after selecting the files to create the database, the destination files will appear in the main window under **Files Loaded**. 
 
 ![FilesLoaded](https://i.imgur.com/FfvNyqH.png)
+
+**Once you've selected the sources for your database, we're ready to move.**
+**Click Generate DB to create your own database.**
