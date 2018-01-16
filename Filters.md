@@ -13,6 +13,7 @@ There are 3 filters available to the user:
 Of course it is possible without a filter at all
 ## Date and time filter
 Enter a start and end date according to the format in the software, and check V in the Time Filter box
+
 ![Time](https://i.imgur.com/jlE0Ber.png)
 
 ## Geographic location filter
