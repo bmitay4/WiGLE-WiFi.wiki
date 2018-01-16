@@ -11,13 +11,23 @@ There are 3 filters available to the user:
 3. Device ID Filter
 
 Of course it is possible without a filter at all
+## Date and time filter
+Enter a start and end date according to the format in the software, and check V in the Time Filter box
+![Time](https://i.imgur.com/jlE0Ber.png)
 
-![Time](https://i.imgur.com/jlE0Ber.png)_Date and time filter_
+## Geographic location filter
+Insert the borders of latitude, longitude, and height, and check V in the Location Filter box
+![Time](https://i.imgur.com/adauZhv.png)
 
-![Time](https://i.imgur.com/adauZhv.png)_geographic location filter_
+## ID Filter filter
+Enter the ID of the device you were using.
 
-![Time](https://i.imgur.com/DtWO327.png)_ID Filter filter_
+The ID appears at the top of each CSV file output from the WiGLE app.
+
+Check V in the ID Filter box
+
+![Time](https://i.imgur.com/DtWO327.png)
 
 **Note that it is possible to select more than one filter**
 
-After selecting the filter you want, click Save changes.
+After selecting the filter(s) you want, click Save changes.
