@@ -14,7 +14,7 @@ At the user's disposal, there are three options for building a database:
 2. By adding a complete folder containing CSV files
 3. By connecting remotely to SQL database
 
-![Adding file](https://i.imgur.com/zqBHYst.png)![Adding DB](https://i.imgur.com/wSAxyQr.png)
+![Adding file](https://i.imgur.com/zqBHYst.png)_By adding individual CSV files_![Adding DB](https://i.imgur.com/wSAxyQr.png)_By connecting remotely to SQL database_
 
 Note that after selecting the files to create the database, the destination files will appear in the main window under **Files Loaded**. 
 
