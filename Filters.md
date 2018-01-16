@@ -9,4 +9,5 @@ There are 3 filters available to the user:
 1. Date and time filter
 2. Filter by geographic location
 3. Device ID Filter
+
 Of course it is possible without a filter at all
