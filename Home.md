@@ -7,3 +7,5 @@ tools, using [WiGLE WiFi Wardriving](https://play.google.com/store/apps/details?
 ![This is what the app looks like](https://i.imgur.com/lYUzGl8.png)
 
 
+Follow the guide to enjoy and operate the software properly.
+
