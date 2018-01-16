@@ -1,4 +1,4 @@
-### In the next tutorial, we'll see how to use the software correctly.
+## This chapter will deal with the creation of a database, with its various layers.
 
 First, let's open the software.
 
