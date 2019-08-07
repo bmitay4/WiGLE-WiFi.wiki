@@ -28,7 +28,7 @@ The ID appears at the top of each CSV file output from the WiGLE app.
 
 Check V in the ID Filter box
 
-![Time](https://i.imgur.com/DtWO327.png)
+![Time](https://i.imgur.com/GqGCpPe.png)
 
 **Note that it is possible to select more than one filter**
 
